@@ -9,7 +9,7 @@ Command line Java Decompiler
 
 
 
-**Language:** Java | **Stars:** 655 | **Last updated:** 2026-11-28
+**Language:** Java | **Stars:** 656 | **Last updated:** 2026-12-16
 
 [View on GitHub](https://github.com/intoolswetrust/jd-cli)
 
